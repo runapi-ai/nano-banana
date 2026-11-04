@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/nano-banana/releases/tag/v0.3.0) - 2026-11-04
+
+### Added
+- Support nano-banana-2.1 for single-image generation and editing at 1K, 2K, and 4K.
+
+
 ## [v0.2.11](https://github.com/runapi-ai/nano-banana/releases/tag/v0.2.11) - 2026-08-12
 
 ### Changed
