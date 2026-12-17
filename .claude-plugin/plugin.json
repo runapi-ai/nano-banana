@@ -3,8 +3,6 @@
   "version": "0.3.0",
   "description": "RunAPI Nano Banana skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/nano-banana/SKILL.md"
-    }
+    "./skills/nano-banana"
   ]
 }
